@@ -8,9 +8,12 @@ console.log(kolli[2]);
 console.log(family["parents"]["fathers"][1])
 ```
 3. 
+```javascript
 let breakfast = {
-"The Lumberjack":
-    {
-        "Ingredients": ["eggs","sausage","toast","hashbrowns","pancakes"],
-    }
+    name:"The Lumberjack",
+    ingredients: ["eggs","sausage","toast","hashbrowns","pancakes"],
+    price:9.95
  };
+```
+4. 
+
