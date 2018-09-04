@@ -5,7 +5,9 @@ console.log(kolli[2]);
 ```
 2.
 ```javascript
-console.log(family["parents"]["fathers"][1])
+console.log(family["parents"]["fathers"][1]["name"])
+//bæði virkar
+console.log(family.parents.fathers[1].name)
 ```
 3. 
 ```javascript
@@ -16,4 +18,14 @@ let breakfast = {
  };
 ```
 4. 
-
+```javascript
+printAccountSummary: function(){
+        return "Welcome!\nYour balance is currently $"+this.balance+" and your interest rate is "+this.interestRatePercent+"%."
+    }
+```
+5.
+```javascript
+donuts.forEach(function nuts(donuts1){
+    console.log(donuts1.type + " donuts cost $"+donuts1.cost+" each");
+});
+```
