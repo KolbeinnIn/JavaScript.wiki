@@ -13,7 +13,7 @@ var fall = function(asd) {
 
 (function fall(asd) {
     return asd;
-}
+})
 ```
 5. fyrsti sviginn segir að þetta function keyrir bara einusinni, svigi 2 á að taka input en það er ekkert í þeim sviga, allt innan í slaufu svigunum er kóði sem á að keyra. alert sviginn inniheldur value sem á að skila í formi alert. seinasti sviginn keyrir functionið.<br>
 ```javascript
