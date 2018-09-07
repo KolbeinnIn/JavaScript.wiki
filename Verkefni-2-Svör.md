@@ -29,3 +29,26 @@ donuts.forEach(function nuts(donuts1){
     console.log(donuts1.type + " donuts cost $"+donuts1.cost+" each");
 });
 ```
+6.
+```javascript
+function Pizza(alegg,staerd,verd){
+	this.alegg = alegg;
+    this.staerd = staerd;
+	this.verd = verd;
+	
+    this.strengur = function (){
+        let s = "";
+        for (let i=0; i < this.alegg.length;i++){
+            s = s + this.alegg[i] + ",";
+        };
+		return s;
+    }
+	this.uppl = function (){
+		return this.staerd + "("+this.strengur()+") verð: " + String(this.verd);
+	}
+}
+pizza1 = new Pizza(["skinka","ananas"],"Stór",2395);
+pizza2 = new Pizza(["skinka","pepperoni","ostur"],"Mið",2295);
+pizza1.uppl();
+pizza2.uppl();
+```
