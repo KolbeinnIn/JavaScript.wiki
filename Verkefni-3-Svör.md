@@ -3,7 +3,9 @@
 2.fallið Book inniheldur breytuna isbn og fallið getIsbn sem tilheyrir Book er skilgreint fyrir utan upprunalega fallið til þess að aðskilja methods og data.
 Vegna þess að skrifað er: Book.getIsbn en ekki Book.prototype.getIsbn, þá erfir afkomandi ekki fallið getIsbn().
 
-3. 
+3.
+```javascript
+//Prototype útfærsla
 function Geimflaug(speed, life, name){
 	this.speed = speed;
 	this.life = life;
@@ -13,22 +15,54 @@ function Geimflaug(speed, life, name){
 Geimflaug.prototype.flaug = function () {
 	return `${this.name}, speed: ${this.speed}, life: ${this.life}`
 };
-ƒ () {
-	return `${this.name}, speed: ${this.speed}, life: ${this.life}`
-}
-geimflaug1 = Geimflaug(10,10,"Galactica")
-geimflaug2 = Geimflaug(5,15,"Midway")
-geimflaug3 = Geimflaug(15,10,"Oberyn")
+
+geimflaug1 = new Geimflaug(10,10,"Galactica")
+geimflaug2 = new Geimflaug(5,15,"Midway")
+geimflaug3 = new Geimflaug(15,10,"Oberyn")
+ 
 Geimflaug.prototype.fly = function() {
-	this.speed +=1;
+	this.speed++;
 };
 function GeimflaugP(speed, life, name, shoot){
 	this.speed = speed;
 	this.life = life;
 	this.name = name;
-	this.shoot = shoot
 };
 
 GeimflaugP.prototype.setLife = function () {
-	this.life += 1;
+	this.life++;
 };
+
+geimflaug4 = new GeimflaugP(15,15,"flottnafn")
+geimflaug5 = new GeimflaugP(5,20,"Tank")
+
+GeimflaugP.prototype.__proto__ = Geimflaug.prototype;
+//---------------------------------------------------
+//Class útfærsla
+
+class GeimflaugC { //C í GeimflaugC er bara til að hafa annað nafn en í prototype útfærslunni.
+	constructor(speed,life,name){
+		this.speed = speed;
+		this.life = life;
+		this.name = name;
+	}	
+	flaug(){
+    	return `${this.name}, speed: ${this.speed}, life: ${this.life}`
+	}
+	fly(){
+		this.speed++;
+	}
+}
+
+gf1 = new GeimflaugC(10,10,"GalacticaC");
+gf2 = new GeimflaugC(5,15,"MidwayC");
+gf3 = new GeimflaugC(15,10,"OberynC");
+
+class GFChild extends GeimflaugC{
+	setLife(){
+		this.life++;
+	}
+}
+gf4 = new GFChild(15,15,"flottnafnC");
+gf5 = new GFChild(5,20,"TankC");
+```
