@@ -1,7 +1,7 @@
 1. Prototype kerfið er leið fyrir objecta til að erfa aðferðir og properties án þess að copy-a kóðan frá þeim aðferðum.
 Þegar þú skilgreinir klasa í JavaScript þá verður til object um leið með þeim klasa, það verður til physically á meðan í t.d. python þegar þú skilgreinir klasa þá þarftu að búa til instance með því að skrifa: breyta = dæmiKlasi(parameter), einungis þá verður hann til.
 
-2.fallið Book inniheldur breytuna isbn og fallið getIsbn sem tilheyrir Book er skilgreint fyrir utan upprunalega fallið til þess að aðskilja methods og data.
+2. fallið Book inniheldur breytuna isbn og fallið getIsbn sem tilheyrir Book er skilgreint fyrir utan upprunalega fallið til þess að aðskilja methods og data.
 Vegna þess að skrifað er: Book.getIsbn en ekki Book.prototype.getIsbn, þá erfir afkomandi ekki fallið getIsbn().
 
 3.
@@ -38,7 +38,9 @@ geimflaug4 = new GeimflaugP(15,15,"flottnafn")
 geimflaug5 = new GeimflaugP(5,20,"Tank")
 
 GeimflaugP.prototype.__proto__ = Geimflaug.prototype;
-//---------------------------------------------------
+```
+4.
+```javascript
 //Class útfærsla
 
 class GeimflaugC { //C í GeimflaugC er bara til að hafa annað nafn en í prototype útfærslunni.
