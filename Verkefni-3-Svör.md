@@ -38,6 +38,7 @@ geimflaug4 = new GeimflaugP(15,15,"flottnafn")
 geimflaug5 = new GeimflaugP(5,20,"Tank")
 
 GeimflaugP.prototype.__proto__ = Geimflaug.prototype;
+GeimflaugP.prototype.constructor = GeimflaugP;
 ```
 4.
 ```javascript
