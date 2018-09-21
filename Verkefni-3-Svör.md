@@ -2,7 +2,8 @@
 Þegar þú skilgreinir klasa í JavaScript þá verður til object um leið með þeim klasa, það verður til physically á meðan í t.d. python þegar þú skilgreinir klasa þá þarftu að búa til instance með því að skrifa: breyta = dæmiKlasi(parameter), einungis þá verður hann til.
 
 2. fallið Book inniheldur breytuna isbn og fallið getIsbn sem tilheyrir Book er skilgreint fyrir utan upprunalega fallið til þess að aðskilja methods og data.
-Vegna þess að skrifað er: Book.getIsbn en ekki Book.prototype.getIsbn, þá erfir afkomandi ekki fallið getIsbn().
+Vegna þess að skrifað er: Book.getIsbn en ekki Book.prototype.getIsbn, þá erfir afkomandi ekki fallið getIsbn().<br>
+Eða bókstaflega bara Book.getIsbn er að segja að Book á getIsbn functionið.
 
 3.
 ```javascript
