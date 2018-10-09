@@ -8,3 +8,5 @@ Næstu skref:
 * ef player er á jörðinni í of langan tíma þá myndi hann missa 1 líf.
 * grafík
 * betra structure á kóða.
+
+[Myndband sem sýnir virkni.](https://youtu.be/qcpCsQvd1Ss)
